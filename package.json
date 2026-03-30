@@ -1,0 +1,16 @@
+{
+  "name": "tiktok-shop-api-redirect",
+  "version": "1.0.0",
+  "description": "TikTok Shop API redirect endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["tiktok", "api", "oauth"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
